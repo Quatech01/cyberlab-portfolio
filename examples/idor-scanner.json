@@ -1,0 +1,37 @@
+{
+  "target": "http://127.0.0.1:4461",
+  "findings": [
+    {
+      "endpoint": "/api/v1/users/*/profile",
+      "vulnerability_type": "IDOR",
+      "evidence": "Authenticated as user 1 (alice), successfully accessed user profile(s) belonging to other users: /api/v1/users/2/profile, /api/v1/users/3/profile",
+      "severity": "HIGH",
+      "accessible_ids": [
+        "/api/v1/users/2/profile",
+        "/api/v1/users/3/profile"
+      ]
+    },
+    {
+      "endpoint": "/api/v1/documents/*",
+      "vulnerability_type": "IDOR",
+      "evidence": "Authenticated as user 1 (alice), successfully accessed document(s) belonging to other users: /api/v1/documents/20, /api/v1/documents/21, /api/v1/documents/30",
+      "severity": "HIGH",
+      "accessible_ids": [
+        "/api/v1/documents/20",
+        "/api/v1/documents/21",
+        "/api/v1/documents/30"
+      ]
+    },
+    {
+      "endpoint": "/api/v1/orders/*",
+      "vulnerability_type": "IDOR",
+      "evidence": "Authenticated as user 1 (alice), successfully accessed order(s) belonging to other users: /api/v1/orders/200, /api/v1/orders/300",
+      "severity": "HIGH",
+      "accessible_ids": [
+        "/api/v1/orders/200",
+        "/api/v1/orders/300"
+      ]
+    }
+  ],
+  "summary": "Found 3 IDOR vulnerability/vulnerabilities at http://127.0.0.1:4461. Vulnerable v1 endpoints expose resources across user boundaries; v2 endpoints correctly enforce ownership."
+}

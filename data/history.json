@@ -1537,5 +1537,31 @@
       "Canvas bar chart for vote distribution in self-contained SPA"
     ],
     "failure_reason": null
+  },
+  {
+    "id": 61,
+    "project_type": "security_tool",
+    "project": "idor-scanner",
+    "title": "Insecure Direct Object Reference Scanner",
+    "description": "Tests API endpoints for IDOR by iterating through resource IDs and checking if access control is enforced. Demo server has user profile, document, and order endpoints — v1 versions perform authentication only (vulnerable), v2 versions enforce ownership (safe). The scanner authenticates as one user and probes resources belonging to other users, reporting cross-boundary access as HIGH severity findings.",
+    "category": "authentication_and_access",
+    "repo": "cyberlab-idor-scanner",
+    "date": "2026-11-30T14:56:34.793Z",
+    "status": "success",
+    "language": "python",
+    "server_framework": "fastapi",
+    "summary": "Built an IDOR scanner in Python that probes three resource types (user profiles, documents, orders) across v1 vulnerable and v2 safe endpoints. All 25 pytest tests passed.",
+    "tests_passed": 25,
+    "tests_failed": 0,
+    "concepts_demonstrated": [
+      "Insecure Direct Object Reference (IDOR)",
+      "broken access control",
+      "authentication vs authorisation",
+      "ownership enforcement",
+      "cross-user resource enumeration",
+      "HTTP 403 on ownership failure",
+      "admin role bypass pattern"
+    ],
+    "failure_reason": null
   }
 ]
