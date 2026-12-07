@@ -1,5 +1,5 @@
 {
-  "target": "http://127.0.0.1:4729",
+  "target": "http://127.0.0.1:4766",
   "findings": [
     {
       "endpoint": "/files/vuln_photo.jpg",
