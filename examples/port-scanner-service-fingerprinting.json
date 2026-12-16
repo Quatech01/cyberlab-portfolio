@@ -1,23 +1,23 @@
 {
-  "target": "http://localhost:4348",
+  "target": "http://localhost:4177",
   "host": "localhost",
-  "portRange": "4348-4358",
-  "scanTime": "2026-12-07T23:25:24.937Z",
+  "portRange": "4177-4187",
+  "scanTime": "2026-12-16T17:09:55.574Z",
   "findings": [
     {
-      "endpoint": "localhost:4348",
-      "port": 4348,
+      "endpoint": "localhost:4177",
+      "port": 4177,
       "state": "open",
       "vulnerability_type": "exposed-service",
       "service": "http",
       "version": "DemoApp/1.0 (Node.js/Express)",
-      "evidence": "HTTP/1.1 200 OK\\r\\nX-Powered-By: Express\\r\\nServer: DemoApp/1.0 (Node.js/Express)\\r\\nContent-Type: application/json; charset=utf-8\\r\\nContent-Length: 67\\r\\nETag: W/\"43-ARKBP2ETmqAp82rqmrXrt2FgaOU\"\\r\\nDate: Mon, 0",
+      "evidence": "HTTP/1.1 200 OK\\r\\nX-Powered-By: Express\\r\\nServer: DemoApp/1.0 (Node.js/Express)\\r\\nContent-Type: application/json; charset=utf-8\\r\\nContent-Length: 67\\r\\nETag: W/\"43-ARKBP2ETmqAp82rqmrXrt2FgaOU\"\\r\\nDate: Wed, 1",
       "confidence": "HIGH",
       "severity": "INFO"
     },
     {
-      "endpoint": "localhost:4349",
-      "port": 4349,
+      "endpoint": "localhost:4178",
+      "port": 4178,
       "state": "open",
       "vulnerability_type": "exposed-service",
       "service": "echo",
@@ -27,8 +27,8 @@
       "severity": "INFO"
     },
     {
-      "endpoint": "localhost:4350",
-      "port": 4350,
+      "endpoint": "localhost:4179",
+      "port": 4179,
       "state": "open",
       "vulnerability_type": "exposed-service",
       "service": "smtp",
