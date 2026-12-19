@@ -1,6 +1,6 @@
 {
-  "target": "http://localhost:4248",
-  "timestamp": "2026-12-16T17:10:06.643Z",
+  "target": "http://localhost:4207",
+  "timestamp": "2026-12-19T11:21:45.590Z",
   "findings": [
     {
       "endpoint": "/vuln/html",

@@ -1623,5 +1623,35 @@
       "CSP severity grading HIGH / MEDIUM based on exploit impact"
     ],
     "failure_reason": null
+  },
+  {
+    "id": 64,
+    "project_type": "fullstack_app",
+    "project": "dbs-check-portal",
+    "title": "DBS Check Request and Tracking Portal",
+    "description": "A full-stack Disclosure and Barring Service (DBS) check management system for UK employers, demonstrating JWT authentication, role-based access control, and secure handling of sensitive personal data including NI number masking and audit logging.",
+    "category": "uk_applications",
+    "repo": "cyberlab-dbs-check-portal",
+    "date": "2026-12-19T11:21:21.402Z",
+    "status": "success",
+    "language": "node",
+    "server_framework": "express",
+    "summary": "Built a full-stack DBS check portal with employer/admin roles, JWT + CSRF auth, NI number masking, parameterised SQLite queries, and security headers. All 20 tests passed.",
+    "tests_passed": 20,
+    "tests_failed": 0,
+    "concepts_demonstrated": [
+      "JWT authentication",
+      "bcrypt password hashing",
+      "role-based access control",
+      "CSRF protection",
+      "NI number masking",
+      "parameterised SQL queries",
+      "audit logging",
+      "security headers via Helmet",
+      "input validation with UK format checks",
+      "rate limiting",
+      "refresh token revocation"
+    ],
+    "failure_reason": null
   }
 ]

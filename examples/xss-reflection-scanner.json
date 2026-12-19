@@ -1,6 +1,6 @@
 {
-  "target": "http://localhost:4589",
-  "scanned_at": "2026-12-16T17:09:54.565Z",
+  "target": "http://localhost:4204",
+  "scanned_at": "2026-12-19T11:21:33.415Z",
   "endpoints_tested": [
     "/search",
     "/search-escaped",

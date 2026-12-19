@@ -1,5 +1,5 @@
 {
-  "target": "http://127.0.0.1:4220",
+  "target": "http://127.0.0.1:4720",
   "findings": [
     {
       "endpoint": "/api/vulnerable/login",

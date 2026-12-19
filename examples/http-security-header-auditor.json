@@ -1,5 +1,5 @@
 {
-  "target": "http://localhost:4769",
+  "target": "http://localhost:4532",
   "findings": [
     {
       "endpoint": "/headers/none",
