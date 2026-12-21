@@ -1,0 +1,30 @@
+{
+  "target": "http://127.0.0.1:4848",
+  "findings": [
+    {
+      "endpoint": "/api/admin-panel",
+      "vulnerability_type": "UNRESTRICTED_ADMIN_ACCESS",
+      "evidence": "GET /api/admin-panel returned 200 from public IP 203.0.113.1 — expected restriction: 192.168.0.0/24",
+      "severity": "HIGH"
+    },
+    {
+      "endpoint": "/api/admin-panel",
+      "vulnerability_type": "DANGEROUS_METHOD_EXPOSED",
+      "evidence": "DELETE /api/admin-panel returned 200 from public IP 203.0.113.1 — should be blocked",
+      "severity": "MEDIUM"
+    },
+    {
+      "endpoint": "/api/confidential",
+      "vulnerability_type": "MISSING_IP_RESTRICTION",
+      "evidence": "GET /api/confidential returned 200 from public IP 203.0.113.1 — expected restriction: 10.0.0.0/8",
+      "severity": "HIGH"
+    }
+  ],
+  "summary": {
+    "total_endpoints_tested": 4,
+    "findings_count": 3,
+    "high_severity": 2,
+    "medium_severity": 1,
+    "low_severity": 0
+  }
+}

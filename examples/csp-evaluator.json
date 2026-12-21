@@ -1,62 +1,62 @@
 {
-  "target": "http://127.0.0.1:4720",
+  "target": "http://127.0.0.1:4210",
   "findings": [
     {
-      "endpoint": "http://127.0.0.1:4720/vulnerable",
+      "endpoint": "http://127.0.0.1:4210/vulnerable",
       "vulnerability_type": "missing_csp",
       "evidence": "No Content-Security-Policy header present",
       "severity": "HIGH"
     },
     {
-      "endpoint": "http://127.0.0.1:4720/weak",
+      "endpoint": "http://127.0.0.1:4210/weak",
       "vulnerability_type": "unsafe_inline_script",
       "evidence": "script-src contains 'unsafe-inline' — allows inline script execution: default-src *; script-src 'unsafe-inline' 'unsafe-eval' *; style-src 'unsafe-inline' *",
       "severity": "HIGH"
     },
     {
-      "endpoint": "http://127.0.0.1:4720/weak",
+      "endpoint": "http://127.0.0.1:4210/weak",
       "vulnerability_type": "unsafe_eval_script",
       "evidence": "script-src contains 'unsafe-eval' — allows eval() and similar sinks: default-src *; script-src 'unsafe-inline' 'unsafe-eval' *; style-src 'unsafe-inline' *",
       "severity": "HIGH"
     },
     {
-      "endpoint": "http://127.0.0.1:4720/weak",
+      "endpoint": "http://127.0.0.1:4210/weak",
       "vulnerability_type": "wildcard_source",
       "evidence": "CSP contains wildcard '*' allowing resources from any origin: default-src *; script-src 'unsafe-inline' 'unsafe-eval' *; style-src 'unsafe-inline' *",
       "severity": "HIGH"
     },
     {
-      "endpoint": "http://127.0.0.1:4720/weak",
+      "endpoint": "http://127.0.0.1:4210/weak",
       "vulnerability_type": "unrestricted_object_src",
       "evidence": "object-src is not restricted to 'none' — plugins (Flash, Java) may execute",
       "severity": "MEDIUM"
     },
     {
-      "endpoint": "http://127.0.0.1:4720/weak",
+      "endpoint": "http://127.0.0.1:4210/weak",
       "vulnerability_type": "unsafe_inline_style",
       "evidence": "style-src contains 'unsafe-inline' — enables CSS-based data exfiltration: default-src *; script-src 'unsafe-inline' 'unsafe-eval' *; style-src 'unsafe-inline' *",
       "severity": "MEDIUM"
     },
     {
-      "endpoint": "http://127.0.0.1:4720/weak",
+      "endpoint": "http://127.0.0.1:4210/weak",
       "vulnerability_type": "missing_base_uri",
       "evidence": "base-uri directive absent — <base> tag injection can hijack relative-URL navigation",
       "severity": "MEDIUM"
     },
     {
-      "endpoint": "http://127.0.0.1:4720/moderate",
+      "endpoint": "http://127.0.0.1:4210/moderate",
       "vulnerability_type": "unrestricted_object_src",
       "evidence": "object-src is not restricted to 'none' — plugins (Flash, Java) may execute",
       "severity": "MEDIUM"
     },
     {
-      "endpoint": "http://127.0.0.1:4720/moderate",
+      "endpoint": "http://127.0.0.1:4210/moderate",
       "vulnerability_type": "unsafe_inline_style",
       "evidence": "style-src contains 'unsafe-inline' — enables CSS-based data exfiltration: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'",
       "severity": "MEDIUM"
     },
     {
-      "endpoint": "http://127.0.0.1:4720/moderate",
+      "endpoint": "http://127.0.0.1:4210/moderate",
       "vulnerability_type": "missing_base_uri",
       "evidence": "base-uri directive absent — <base> tag injection can hijack relative-URL navigation",
       "severity": "MEDIUM"

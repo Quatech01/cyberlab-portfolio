@@ -1653,5 +1653,33 @@
       "refresh token revocation"
     ],
     "failure_reason": null
+  },
+  {
+    "id": 65,
+    "project_type": "security_tool",
+    "project": "firewall-rule-simulator",
+    "title": "Firewall Rule Simulator",
+    "description": "A Python-based firewall policy analyser that probes endpoints with spoofed X-Forwarded-For headers to detect overly permissive access control rules. Demo server (FastAPI) runs a firewall middleware evaluating ordered allow/deny rules against IP CIDR ranges, URL paths, and HTTP methods. Intentionally misconfigured endpoints include an admin panel accessible from any public IP (should be 192.168.0.0/24), a confidential data endpoint with no IP restriction (should be 10.0.0.0/8), and a DELETE method left open from public IPs. Safe endpoints — a public info route and an internal-only route — are correctly configured and must not trigger false positive findings. The tool fetches the endpoint manifest, probes each sensitive endpoint from a public IP, and reports UNRESTRICTED_ADMIN_ACCESS, MISSING_IP_RESTRICTION, and DANGEROUS_METHOD_EXPOSED findings with HIGH/MEDIUM severity.",
+    "category": "network_security",
+    "repo": "cyberlab-firewall-rule-simulator",
+    "date": "2026-12-21T17:08:07.711Z",
+    "status": "success",
+    "language": "python",
+    "server_framework": "fastapi",
+    "summary": "Built a firewall rule analyser in Python that detects misconfigured access control policies by probing endpoints with spoofed public IPs. All 28 pytest tests passed on the first run.",
+    "tests_passed": 28,
+    "tests_failed": 0,
+    "concepts_demonstrated": [
+      "network firewall policy evaluation",
+      "ordered rule matching (first-match-wins)",
+      "CIDR notation and IP range matching",
+      "X-Forwarded-For header spoofing in security testing",
+      "default-deny network policy",
+      "HTTP method restriction (DELETE/PUT exposure)",
+      "overly permissive CIDR misconfiguration",
+      "per-endpoint access control verification",
+      "FastAPI BaseHTTPMiddleware for request interception"
+    ],
+    "failure_reason": null
   }
 ]

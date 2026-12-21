@@ -1,5 +1,5 @@
 {
-  "target": "http://localhost:4498",
+  "target": "http://localhost:4497",
   "findings": [
     {
       "endpoint": "/dns?domain=vulnerable.example.com&type=TXT",

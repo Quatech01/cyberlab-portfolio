@@ -1,12 +1,12 @@
 {
-  "target": "http://127.0.0.1:4774",
+  "target": "http://127.0.0.1:4379",
   "findings": [
     {
-      "endpoint": "127.0.0.1:4776",
+      "endpoint": "127.0.0.1:4381",
       "vulnerability_type": "ABRUPT_CONNECTION_RESET",
-      "evidence": "Server on port 4776 sent TCP RST after receiving probe data (Receives probe data then abruptly resets the connection with TCP RST instead of FIN)",
+      "evidence": "Server on port 4381 sent TCP RST after receiving probe data (Receives probe data then abruptly resets the connection with TCP RST instead of FIN)",
       "severity": "MEDIUM"
     }
   ],
-  "summary": "Probed 2 TCP endpoint(s) on 127.0.0.1. 1 finding(s). port 4775 (normal_fin): NORMAL_CLOSE, port 4776 (rst): RST."
+  "summary": "Probed 2 TCP endpoint(s) on 127.0.0.1. 1 finding(s). port 4380 (normal_fin): NORMAL_CLOSE, port 4381 (rst): RST."
 }

@@ -1,6 +1,6 @@
 {
-  "target": "http://localhost:4413",
-  "scanTime": "2026-12-19T11:21:38.935Z",
+  "target": "http://localhost:4339",
+  "scanTime": "2026-12-21T17:08:28.650Z",
   "findings": [
     {
       "endpoint": "/algorithms",
