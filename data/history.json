@@ -1681,5 +1681,34 @@
       "FastAPI BaseHTTPMiddleware for request interception"
     ],
     "failure_reason": null
+  },
+  {
+    "id": 66,
+    "project_type": "fullstack_app",
+    "project": "admissions-management-system",
+    "title": "Admissions Management System",
+    "description": "A full-stack school admissions platform tailored to the UK admissions process. Backend: Express API with SQLite (node:sqlite) managing applications, users, offers, and waiting list. Features: parents submit applications with UK-specific fields (postcode, catchment flag, sibling link, looked-after status, medical and SEN notes, GDPR consent), system ranks by UK admissions criteria (LAC first, sibling, catchment, distance), admins review and update statuses, generate offers, and manage a waiting list. Frontend: self-contained SPA with login, registration, applicant dashboard, and admin panel. DevSecOps: JWT access + refresh tokens with server-side revocation, bcrypt password hashing, Helmet security headers, CSRF token enforcement, express-validator input validation, rate limiting, parameterised queries throughout, role-based access control (admin/officer/applicant).",
+    "category": "education_platforms",
+    "repo": "cyberlab-admissions-management-system",
+    "date": "2026-12-22T23:29:49.443214+00:00",
+    "status": "success",
+    "language": "node",
+    "server_framework": "express",
+    "summary": "Built a full-stack UK school admissions portal with JWT authentication, RBAC, and School Admissions Code 2021 priority ranking. All 26 tests pass covering auth flow, RBAC, security headers, input validation, and business logic.",
+    "tests_passed": 26,
+    "tests_failed": 0,
+    "concepts_demonstrated": [
+      "JWT authentication with refresh tokens",
+      "bcrypt password hashing",
+      "role-based access control",
+      "parameterized SQL queries",
+      "CSRF protection",
+      "security headers via Helmet",
+      "input validation with express-validator",
+      "rate limiting",
+      "UK admissions criteria ranking",
+      "server-side token revocation"
+    ],
+    "failure_reason": null
   }
 ]

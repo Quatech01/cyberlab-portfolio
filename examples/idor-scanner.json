@@ -1,5 +1,5 @@
 {
-  "target": "http://127.0.0.1:4554",
+  "target": "http://127.0.0.1:4395",
   "findings": [
     {
       "endpoint": "/api/v1/users/*/profile",
@@ -33,5 +33,5 @@
       ]
     }
   ],
-  "summary": "Found 3 IDOR vulnerability/vulnerabilities at http://127.0.0.1:4554. Vulnerable v1 endpoints expose resources across user boundaries; v2 endpoints correctly enforce ownership."
+  "summary": "Found 3 IDOR vulnerability/vulnerabilities at http://127.0.0.1:4395. Vulnerable v1 endpoints expose resources across user boundaries; v2 endpoints correctly enforce ownership."
 }

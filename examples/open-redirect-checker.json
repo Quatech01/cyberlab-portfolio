@@ -1,5 +1,5 @@
 {
-  "target": "http://localhost:4515",
+  "target": "http://localhost:4618",
   "findings": [
     {
       "endpoint": "/redirect/unsafe",
