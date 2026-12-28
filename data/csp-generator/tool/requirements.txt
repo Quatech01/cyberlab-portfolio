@@ -1,0 +1,1 @@
+# Tool uses Python stdlib only (argparse, json, urllib, html.parser)

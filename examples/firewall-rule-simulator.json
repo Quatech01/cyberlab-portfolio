@@ -1,5 +1,5 @@
 {
-  "target": "http://127.0.0.1:4787",
+  "target": "http://127.0.0.1:4399",
   "findings": [
     {
       "endpoint": "/api/admin-panel",

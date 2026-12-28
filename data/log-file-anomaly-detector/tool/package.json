@@ -1,0 +1,11 @@
+{
+  "name": "log-anomaly-tool",
+  "version": "1.0.0",
+  "description": "Log file anomaly detection tool",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Uchechukwu Odoemelam",
+  "license": "MIT"
+}

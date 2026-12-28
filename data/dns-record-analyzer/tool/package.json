@@ -1,0 +1,11 @@
+{
+  "name": "dns-record-analyzer-tool",
+  "version": "1.0.0",
+  "description": "DNS record analyzer and email authentication auditor",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Uchechukwu Odoemelam",
+  "license": "MIT"
+}

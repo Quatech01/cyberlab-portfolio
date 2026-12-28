@@ -1,0 +1,11 @@
+{
+  "name": "csrf-token-validator-tool",
+  "version": "1.0.0",
+  "description": "CSRF vulnerability scanner",
+  "author": "Uchechukwu Odoemelam",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {}
+}

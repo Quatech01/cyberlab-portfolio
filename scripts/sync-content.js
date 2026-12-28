@@ -34,11 +34,16 @@ function main() {
     // Security tools have a tool/ directory; fullstack apps do not
     const isFullstack = entry.project_type === 'fullstack_app';
     if (!isFullstack) {
-      fs.mkdirSync(path.join(destDir, 'tool'), { recursive: true });
-      const toolFile = entry.language === 'python' ? 'main.py' : 'index.js';
-      const toolSrc = path.join(srcDir, 'tool', toolFile);
-      if (fs.existsSync(toolSrc)) {
-        fs.copyFileSync(toolSrc, path.join(destDir, 'tool', toolFile));
+      const toolSrcDir = path.join(srcDir, 'tool');
+      const toolDestDir = path.join(destDir, 'tool');
+      if (fs.existsSync(toolSrcDir)) {
+        fs.mkdirSync(toolDestDir, { recursive: true });
+        for (const file of fs.readdirSync(toolSrcDir)) {
+          const filePath = path.join(toolSrcDir, file);
+          if (fs.statSync(filePath).isFile()) {
+            fs.copyFileSync(filePath, path.join(toolDestDir, file));
+          }
+        }
       }
     }
 

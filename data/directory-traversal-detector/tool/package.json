@@ -1,0 +1,8 @@
+{
+  "name": "directory-traversal-detector",
+  "version": "1.0.0",
+  "description": "Detects path traversal vulnerabilities in file-serving endpoints",
+  "main": "index.js",
+  "author": "Uchechukwu Odoemelam",
+  "license": "MIT"
+}

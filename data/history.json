@@ -1710,5 +1710,31 @@
       "server-side token revocation"
     ],
     "failure_reason": null
+  },
+  {
+    "id": 67,
+    "project_type": "security_tool",
+    "project": "dependency-vulnerability-scanner",
+    "title": "Dependency Vulnerability Scanner",
+    "description": "Reads a running application's package manifest endpoint, checks each dependency version against a local CVE database using version range matching, and reports findings with CVE IDs, severity, affected ranges, and recommended fix versions. Demo FastAPI server exposes manifests with intentionally outdated packages alongside patched packages that produce zero findings.",
+    "category": "secure_coding",
+    "repo": "cyberlab-dependency-vulnerability-scanner",
+    "date": "2026-12-28T15:03:35.960651+00:00",
+    "status": "success",
+    "language": "python",
+    "server_framework": "fastapi",
+    "summary": "Built a Python dependency vulnerability scanner that fetches package manifests from a FastAPI demo server and checks each package against a local CVE database using version range evaluation. All 27 tests passed across server health, CVE detection, false positive prevention, output format validation, and edge cases.",
+    "tests_passed": 27,
+    "tests_failed": 0,
+    "concepts_demonstrated": [
+      "software composition analysis (SCA)",
+      "CVE version range matching",
+      "dependency manifest scanning",
+      "false positive suppression",
+      "graceful failure on unreachable targets",
+      "structured JSON tool output",
+      "OWASP A06 vulnerable and outdated components"
+    ],
+    "failure_reason": null
   }
 ]

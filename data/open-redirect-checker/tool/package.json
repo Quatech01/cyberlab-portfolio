@@ -1,0 +1,10 @@
+{
+  "name": "open-redirect-checker-tool",
+  "version": "1.0.0",
+  "description": "Scanner that detects open redirect vulnerabilities in web endpoints",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {}
+}

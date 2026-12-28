@@ -1,0 +1,11 @@
+{
+  "name": "aes-mode-scanner",
+  "version": "1.0.0",
+  "description": "AES encryption mode security analyser",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Uchechukwu Odoemelam",
+  "license": "MIT"
+}

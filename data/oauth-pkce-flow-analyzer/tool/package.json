@@ -1,0 +1,9 @@
+{
+  "name": "oauth-pkce-flow-analyzer-tool",
+  "version": "1.0.0",
+  "description": "OAuth 2.0 PKCE vulnerability scanner — detects missing PKCE enforcement and open redirect_uri acceptance",
+  "main": "index.js",
+  "author": "Uchechukwu Odoemelam",
+  "license": "MIT",
+  "dependencies": {}
+}

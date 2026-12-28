@@ -1,0 +1,10 @@
+{
+  "name": "sql-injection-detector-tool",
+  "version": "1.0.0",
+  "description": "SQL injection scanner that tests endpoints for SQLi vulnerabilities",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {}
+}

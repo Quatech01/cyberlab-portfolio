@@ -1,5 +1,5 @@
 {
-  "target": "http://127.0.0.1:4547",
+  "target": "http://127.0.0.1:4962",
   "findings": [
     {
       "endpoint": "/search/unsafe",

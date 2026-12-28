@@ -1,0 +1,12 @@
+{
+  "name": "http-security-header-auditor-tool",
+  "version": "1.0.0",
+  "description": "HTTP security header auditing tool",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Uchechukwu Odoemelam",
+  "license": "MIT",
+  "dependencies": {}
+}
