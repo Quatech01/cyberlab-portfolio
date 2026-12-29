@@ -1,6 +1,6 @@
 {
-  "target": "http://localhost:4147",
-  "scan_duration_ms": 114,
+  "target": "http://localhost:4485",
+  "scan_duration_ms": 56,
   "endpoints_tested": 4,
   "findings": [
     {

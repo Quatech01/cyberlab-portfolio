@@ -1,5 +1,5 @@
 {
-  "target": "http://localhost:4309",
+  "target": "http://localhost:4822",
   "findings": [
     {
       "endpoint": "/files/unsafe",

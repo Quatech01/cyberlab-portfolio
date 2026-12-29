@@ -1,6 +1,6 @@
 {
-  "target": "http://localhost:4607",
-  "timestamp": "2026-12-28T15:10:14.985Z",
+  "target": "http://localhost:4504",
+  "timestamp": "2026-12-29T05:25:19.370Z",
   "findings": [
     {
       "endpoint": "/api/vulnerable/encrypt",
@@ -26,7 +26,7 @@
       "issues": [
         "No authentication tag — susceptible to padding oracle attacks and ciphertext bit-flipping"
       ],
-      "evidence": "Random IV per encryption: first=37b5d0a0d82aa84c... second=0a30df5812621aeb..."
+      "evidence": "Random IV per encryption: first=d3cf2fb7c9734bc9... second=0e9d489112cfb2b2..."
     },
     {
       "endpoint": "/api/acceptable/encrypt",
@@ -39,7 +39,7 @@
       "issues": [
         "No authentication tag — ciphertext integrity is not verified (unauthenticated encryption)"
       ],
-      "evidence": "Random IV per encryption: first=e37647ba38699b98... second=295be74c01fe967d..."
+      "evidence": "Random IV per encryption: first=0e2066d5eae45654... second=bf51f2c3107d2bfb..."
     },
     {
       "endpoint": "/api/secure/encrypt",
@@ -50,7 +50,7 @@
       "authenticated": true,
       "deterministic": false,
       "issues": [],
-      "evidence": "Random IV per encryption: first=033d54bf0a67abf6... second=a0c9309d10ee76f9..."
+      "evidence": "Random IV per encryption: first=a7f6a1bc13f9af7d... second=99b609d4c9e81463..."
     }
   ],
   "pattern_test": {

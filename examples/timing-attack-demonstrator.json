@@ -1,29 +1,29 @@
 {
-  "target": "http://127.0.0.1:4898",
+  "target": "http://127.0.0.1:4557",
   "findings": [
     {
       "endpoint": "/api/check-naive",
       "vulnerability_type": "timing_side_channel",
       "evidence": {
         "correlation": 0.999,
-        "delta_ms": 79.34,
+        "delta_ms": 85.45,
         "measurements": [
           {
             "prefix_match": 0,
-            "median_ms": 5.11
+            "median_ms": 1.7
           },
           {
             "prefix_match": 8,
-            "median_ms": 50.67
+            "median_ms": 51.16
           },
           {
             "prefix_match": 15,
-            "median_ms": 84.45
+            "median_ms": 87.15
           }
         ]
       },
       "severity": "HIGH"
     }
   ],
-  "summary": "/api/check-naive: VULNERABLE — timing correlation r=0.999, delta=79.34ms across prefix lengths | /api/check-safe: constant-time — no timing signal (safe)"
+  "summary": "/api/check-naive: VULNERABLE — timing correlation r=0.999, delta=85.45ms across prefix lengths | /api/check-safe: constant-time — no timing signal (safe)"
 }

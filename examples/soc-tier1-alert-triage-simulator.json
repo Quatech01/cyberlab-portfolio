@@ -1,31 +1,31 @@
 {
-  "target": "http://127.0.0.1:4224",
+  "target": "http://127.0.0.1:4585",
   "findings": [
     {
       "endpoint": "/api/alerts",
       "vulnerability_type": "brute_force",
       "evidence": {
-        "alert_id": "9e594f0f-ba2e-42d9-95da-0ba5ecddc36f",
-        "rule": "SSH Brute Force Detected",
-        "host": "db-02",
-        "source_ip": "10.0.0.110",
+        "alert_id": "274e41d0-84f7-4370-92a7-4458d8d63ce0",
+        "rule": "RDP Password Spray",
+        "host": "web-01",
+        "source_ip": "10.0.0.105",
         "severity": "critical",
-        "timestamp": "2026-12-28T15:10:58.283948+00:00",
-        "fp_score": 0.7
+        "timestamp": "2026-12-29T05:26:03.584372+00:00",
+        "fp_score": 0.3
       },
       "severity": "CRITICAL",
-      "recommended_action": "close_fp"
+      "recommended_action": "investigate"
     },
     {
       "endpoint": "/api/alerts",
       "vulnerability_type": "brute_force",
       "evidence": {
-        "alert_id": "d8f751fa-85db-494c-86a3-75807df73353",
+        "alert_id": "d4a01d85-1902-428f-8356-1425b989c7c5",
         "rule": "RDP Password Spray",
-        "host": "web-01",
-        "source_ip": "10.0.0.103",
+        "host": "workstation-05",
+        "source_ip": "10.0.0.101",
         "severity": "high",
-        "timestamp": "2026-12-28T15:10:58.284093+00:00",
+        "timestamp": "2026-12-29T05:26:03.584895+00:00",
         "fp_score": 0.3
       },
       "severity": "HIGH",
@@ -35,177 +35,12 @@
       "endpoint": "/api/alerts",
       "vulnerability_type": "port_scan",
       "evidence": {
-        "alert_id": "7dac6040-a90c-41ca-81a3-054f5c183482",
-        "rule": "Vertical Port Scan",
-        "host": "web-01",
-        "source_ip": "10.0.0.114",
-        "severity": "critical",
-        "timestamp": "2026-12-28T15:10:58.284139+00:00",
-        "fp_score": 0
-      },
-      "severity": "CRITICAL",
-      "recommended_action": "investigate"
-    },
-    {
-      "endpoint": "/api/alerts",
-      "vulnerability_type": "port_scan",
-      "evidence": {
-        "alert_id": "24bd3f07-8773-42dd-aa64-0c1eede287aa",
-        "rule": "Vertical Port Scan",
-        "host": "web-01",
-        "source_ip": "10.0.0.110",
-        "severity": "high",
-        "timestamp": "2026-12-28T15:10:58.284167+00:00",
-        "fp_score": 0.4
-      },
-      "severity": "HIGH",
-      "recommended_action": "investigate"
-    },
-    {
-      "endpoint": "/api/alerts",
-      "vulnerability_type": "lateral_movement",
-      "evidence": {
-        "alert_id": "1e714da9-857d-4ba5-a0d2-02c3eec51be5",
-        "rule": "SMB Lateral Movement",
-        "host": "web-01",
+        "alert_id": "eb38506a-d229-4d3c-a16b-f69c863c649b",
+        "rule": "Horizontal Port Scan",
+        "host": "db-02",
         "source_ip": "10.0.0.112",
         "severity": "critical",
-        "timestamp": "2026-12-28T15:10:58.284207+00:00",
-        "fp_score": 0
-      },
-      "severity": "CRITICAL",
-      "recommended_action": "escalate"
-    },
-    {
-      "endpoint": "/api/alerts",
-      "vulnerability_type": "lateral_movement",
-      "evidence": {
-        "alert_id": "9ce919fb-5d88-42f1-aaa8-67e1a71daced",
-        "rule": "SMB Lateral Movement",
-        "host": "workstation-05",
-        "source_ip": "10.0.0.108",
-        "severity": "high",
-        "timestamp": "2026-12-28T15:10:58.284367+00:00",
-        "fp_score": 0
-      },
-      "severity": "HIGH",
-      "recommended_action": "escalate"
-    },
-    {
-      "endpoint": "/api/alerts",
-      "vulnerability_type": "privilege_escalation",
-      "evidence": {
-        "alert_id": "419e62fa-0548-4dab-b599-e2cce98911a6",
-        "rule": "Sudo Abuse Detected",
-        "host": "auth-03",
-        "source_ip": "10.0.0.109",
-        "severity": "critical",
-        "timestamp": "2026-12-28T15:10:58.284424+00:00",
-        "fp_score": 0
-      },
-      "severity": "CRITICAL",
-      "recommended_action": "escalate"
-    },
-    {
-      "endpoint": "/api/alerts",
-      "vulnerability_type": "privilege_escalation",
-      "evidence": {
-        "alert_id": "95fe542b-e7e2-402b-a172-d0d33d3efa6d",
-        "rule": "Sudo Abuse Detected",
-        "host": "fileserver-06",
-        "source_ip": "10.0.0.104",
-        "severity": "high",
-        "timestamp": "2026-12-28T15:10:58.284475+00:00",
-        "fp_score": 0
-      },
-      "severity": "HIGH",
-      "recommended_action": "escalate"
-    },
-    {
-      "endpoint": "/api/alerts",
-      "vulnerability_type": "malware_beacon",
-      "evidence": {
-        "alert_id": "75dfff8a-aa38-4b3a-a291-5f682a5d86b2",
-        "rule": "C2 Beacon Interval Detected",
-        "host": "jumpbox-04",
-        "source_ip": "10.0.0.101",
-        "severity": "critical",
-        "timestamp": "2026-12-28T15:10:58.284514+00:00",
-        "fp_score": 0
-      },
-      "severity": "CRITICAL",
-      "recommended_action": "escalate"
-    },
-    {
-      "endpoint": "/api/alerts",
-      "vulnerability_type": "malware_beacon",
-      "evidence": {
-        "alert_id": "0895bf0d-eafa-4bbb-84e8-d1f849b4bf8e",
-        "rule": "C2 Beacon Interval Detected",
-        "host": "auth-03",
-        "source_ip": "10.0.0.102",
-        "severity": "high",
-        "timestamp": "2026-12-28T15:10:58.284583+00:00",
-        "fp_score": 0
-      },
-      "severity": "HIGH",
-      "recommended_action": "escalate"
-    },
-    {
-      "endpoint": "/api/alerts",
-      "vulnerability_type": "privilege_escalation",
-      "evidence": {
-        "alert_id": "23e93908-84c3-4285-aac3-a2ee71aa77a2",
-        "rule": "Sudo Abuse Detected",
-        "host": "web-01",
-        "source_ip": "10.0.0.106",
-        "severity": "high",
-        "timestamp": "2026-12-28T15:10:58.284638+00:00",
-        "fp_score": 0
-      },
-      "severity": "HIGH",
-      "recommended_action": "escalate"
-    },
-    {
-      "endpoint": "/api/alerts",
-      "vulnerability_type": "brute_force",
-      "evidence": {
-        "alert_id": "89008059-d09b-41fe-a3ed-f5129b78563b",
-        "rule": "SSH Brute Force Detected",
-        "host": "auth-03",
-        "source_ip": "10.0.0.109",
-        "severity": "low",
-        "timestamp": "2026-12-28T15:10:58.284684+00:00",
-        "fp_score": 0.5
-      },
-      "severity": "LOW",
-      "recommended_action": "investigate"
-    },
-    {
-      "endpoint": "/api/alerts",
-      "vulnerability_type": "privilege_escalation",
-      "evidence": {
-        "alert_id": "af6459d2-76bd-40c9-8e19-387ce5016997",
-        "rule": "Sudo Abuse Detected",
-        "host": "web-01",
-        "source_ip": "10.0.0.105",
-        "severity": "medium",
-        "timestamp": "2026-12-28T15:10:58.284711+00:00",
-        "fp_score": 0.1
-      },
-      "severity": "MEDIUM",
-      "recommended_action": "investigate"
-    },
-    {
-      "endpoint": "/api/alerts",
-      "vulnerability_type": "port_scan",
-      "evidence": {
-        "alert_id": "511e6f3e-b3bf-46f2-8439-2b84289e2688",
-        "rule": "Horizontal Port Scan",
-        "host": "jumpbox-04",
-        "source_ip": "10.0.0.110",
-        "severity": "critical",
-        "timestamp": "2026-12-28T15:10:58.284733+00:00",
+        "timestamp": "2026-12-29T05:26:03.585039+00:00",
         "fp_score": 0.7
       },
       "severity": "CRITICAL",
@@ -215,22 +50,172 @@
       "endpoint": "/api/alerts",
       "vulnerability_type": "port_scan",
       "evidence": {
-        "alert_id": "c67ce45e-ef87-4e13-aaac-06a6be2d038f",
+        "alert_id": "631bd7cb-c0bf-4b49-baf1-76cc938cb953",
         "rule": "Vertical Port Scan",
-        "host": "workstation-05",
-        "source_ip": "10.0.0.105",
+        "host": "web-01",
+        "source_ip": "10.0.0.104",
+        "severity": "high",
+        "timestamp": "2026-12-29T05:26:03.584930+00:00",
+        "fp_score": 0
+      },
+      "severity": "HIGH",
+      "recommended_action": "investigate"
+    },
+    {
+      "endpoint": "/api/alerts",
+      "vulnerability_type": "lateral_movement",
+      "evidence": {
+        "alert_id": "b24f2f00-0995-4e90-a514-4f44443b2cdb",
+        "rule": "Pass-the-Hash Detected",
+        "host": "fileserver-06",
+        "source_ip": "10.0.0.100",
         "severity": "critical",
-        "timestamp": "2026-12-28T15:10:58.284764+00:00",
+        "timestamp": "2026-12-29T05:26:03.584951+00:00",
         "fp_score": 0
       },
       "severity": "CRITICAL",
+      "recommended_action": "escalate"
+    },
+    {
+      "endpoint": "/api/alerts",
+      "vulnerability_type": "lateral_movement",
+      "evidence": {
+        "alert_id": "ae47e2a0-e268-49ac-8144-14e4b2b85b3e",
+        "rule": "SMB Lateral Movement",
+        "host": "fileserver-06",
+        "source_ip": "10.0.0.113",
+        "severity": "high",
+        "timestamp": "2026-12-29T05:26:03.584962+00:00",
+        "fp_score": 0
+      },
+      "severity": "HIGH",
+      "recommended_action": "escalate"
+    },
+    {
+      "endpoint": "/api/alerts",
+      "vulnerability_type": "privilege_escalation",
+      "evidence": {
+        "alert_id": "375d674b-e358-4fd1-a836-7d83cfbc903d",
+        "rule": "Sudo Abuse Detected",
+        "host": "fileserver-06",
+        "source_ip": "10.0.0.103",
+        "severity": "critical",
+        "timestamp": "2026-12-29T05:26:03.584976+00:00",
+        "fp_score": 0
+      },
+      "severity": "CRITICAL",
+      "recommended_action": "escalate"
+    },
+    {
+      "endpoint": "/api/alerts",
+      "vulnerability_type": "privilege_escalation",
+      "evidence": {
+        "alert_id": "57d7c7e9-a4ce-464a-925d-55953720f265",
+        "rule": "Sudo Abuse Detected",
+        "host": "workstation-05",
+        "source_ip": "10.0.0.102",
+        "severity": "high",
+        "timestamp": "2026-12-29T05:26:03.584989+00:00",
+        "fp_score": 0
+      },
+      "severity": "HIGH",
+      "recommended_action": "escalate"
+    },
+    {
+      "endpoint": "/api/alerts",
+      "vulnerability_type": "malware_beacon",
+      "evidence": {
+        "alert_id": "52260626-08fa-44d1-a317-8a571d97ffc3",
+        "rule": "DNS Tunneling Suspected",
+        "host": "web-01",
+        "source_ip": "10.0.0.108",
+        "severity": "critical",
+        "timestamp": "2026-12-29T05:26:03.584999+00:00",
+        "fp_score": 0
+      },
+      "severity": "CRITICAL",
+      "recommended_action": "escalate"
+    },
+    {
+      "endpoint": "/api/alerts",
+      "vulnerability_type": "malware_beacon",
+      "evidence": {
+        "alert_id": "e0af46f3-5635-47b5-b6b1-27e6764d6111",
+        "rule": "C2 Beacon Interval Detected",
+        "host": "jumpbox-04",
+        "source_ip": "10.0.0.112",
+        "severity": "high",
+        "timestamp": "2026-12-29T05:26:03.585009+00:00",
+        "fp_score": 0.4
+      },
+      "severity": "HIGH",
+      "recommended_action": "escalate"
+    },
+    {
+      "endpoint": "/api/alerts",
+      "vulnerability_type": "port_scan",
+      "evidence": {
+        "alert_id": "eaa168e8-dd22-4036-b616-cce1d3265784",
+        "rule": "Vertical Port Scan",
+        "host": "workstation-05",
+        "source_ip": "10.0.0.112",
+        "severity": "high",
+        "timestamp": "2026-12-29T05:26:03.585025+00:00",
+        "fp_score": 0.4
+      },
+      "severity": "HIGH",
       "recommended_action": "investigate"
+    },
+    {
+      "endpoint": "/api/alerts",
+      "vulnerability_type": "lateral_movement",
+      "evidence": {
+        "alert_id": "23c568d7-2005-4d82-9c33-8638eff09430",
+        "rule": "Pass-the-Hash Detected",
+        "host": "workstation-05",
+        "source_ip": "10.0.0.110",
+        "severity": "low",
+        "timestamp": "2026-12-29T05:26:03.585050+00:00",
+        "fp_score": 0.2
+      },
+      "severity": "LOW",
+      "recommended_action": "investigate"
+    },
+    {
+      "endpoint": "/api/alerts",
+      "vulnerability_type": "malware_beacon",
+      "evidence": {
+        "alert_id": "90306e62-10b5-498c-be6a-70679d41b959",
+        "rule": "C2 Beacon Interval Detected",
+        "host": "db-02",
+        "source_ip": "10.0.0.107",
+        "severity": "low",
+        "timestamp": "2026-12-29T05:26:03.585060+00:00",
+        "fp_score": 0.2
+      },
+      "severity": "LOW",
+      "recommended_action": "investigate"
+    },
+    {
+      "endpoint": "/api/alerts",
+      "vulnerability_type": "brute_force",
+      "evidence": {
+        "alert_id": "953f780c-8671-468a-b75f-4326618982e6",
+        "rule": "RDP Password Spray",
+        "host": "web-01",
+        "source_ip": "10.0.0.112",
+        "severity": "low",
+        "timestamp": "2026-12-29T05:26:03.585070+00:00",
+        "fp_score": 0.9
+      },
+      "severity": "LOW",
+      "recommended_action": "close_fp"
     }
   ],
   "summary": {
     "total_open": 15,
-    "after_dedup": 15,
-    "recommended_escalate": 7,
+    "after_dedup": 14,
+    "recommended_escalate": 6,
     "recommended_investigate": 6,
     "recommended_close_fp": 2
   }
