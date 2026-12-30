@@ -1,5 +1,5 @@
 {
-  "target": "http://localhost:4517",
+  "target": "http://localhost:4260",
   "findings": [
     {
       "endpoint": "/auth/token",

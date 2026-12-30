@@ -1,13 +1,13 @@
 {
-  "target": "http://localhost:4714",
-  "timestamp": "2026-12-29T05:25:16.356Z",
+  "target": "http://localhost:4241",
+  "timestamp": "2026-12-30T05:30:06.352Z",
   "findings": [
     {
       "endpoint": "/files/high",
       "vulnerability_type": "high_entropy_content",
-      "evidence": "entropy 7.9804 bits/byte exceeds threshold 6.0 — file: random.bin",
+      "evidence": "entropy 7.9859 bits/byte exceeds threshold 6.0 — file: random.bin",
       "severity": "HIGH",
-      "entropy": 7.9804,
+      "entropy": 7.9859,
       "classification": "encrypted_or_packed",
       "size_bytes": 10240,
       "filename": "random.bin"
@@ -15,9 +15,9 @@
     {
       "endpoint": "/files/encrypted",
       "vulnerability_type": "high_entropy_content",
-      "evidence": "entropy 7.9840 bits/byte exceeds threshold 6.0 — file: vault.enc",
+      "evidence": "entropy 7.9824 bits/byte exceeds threshold 6.0 — file: vault.enc",
       "severity": "HIGH",
-      "entropy": 7.984,
+      "entropy": 7.9824,
       "classification": "encrypted_or_packed",
       "size_bytes": 10240,
       "filename": "vault.enc"

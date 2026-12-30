@@ -1,6 +1,6 @@
 {
-  "target": "http://localhost:4901",
-  "session": "scanner-1798521917659-151505",
+  "target": "http://localhost:4941",
+  "session": "scanner-1798608609172-j47p7t",
   "findings": [
     {
       "endpoint": "/transfer/vulnerable",

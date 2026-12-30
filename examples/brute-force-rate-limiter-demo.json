@@ -1,6 +1,6 @@
 {
-  "target": "http://localhost:4410",
-  "scannedAt": "2026-12-29T05:25:14.712Z",
+  "target": "http://localhost:4983",
+  "scannedAt": "2026-12-30T05:30:04.167Z",
   "findings": [
     {
       "endpoint": "/login/vulnerable",
